@@ -6,3 +6,8 @@ backend/uploads/*
 !backend/uploads/.gitkeep
 __pycache__/
 .vercel
+
+# generated at runtime
+backend/debug_log.csv
+backend/Details_csv.csv
+backend/internship_links*.txt

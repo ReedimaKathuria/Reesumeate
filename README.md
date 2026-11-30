@@ -28,30 +28,18 @@
 ```
 ResuMate/
 ├── backend/
-│   ├── backend/
 │   ├── config/
 │   ├── github/
 │   ├── models/
 │   ├── nltk_data/
 │   ├── node_modules/
-│   ├── public/
 │   ├── routes/
 │   ├── templates/
 │   ├── uploads/
-│   ├── venv/
-│   ├── .env
-│   ├── ats_matcher.py
-│   ├── debug_log.csv
-│   ├── demo.py
-│   ├── Details_csv/
-│   ├── Details_csv.csv
 │   ├── Dockerfile
-│   ├── internshp_links_apply.txt
-│   ├── internship_links.txt
 │   ├── package-lock.json
 │   ├── package.json
 │   ├── requirements.txt
-│   ├── Resume-7.pdf
 │   ├── resume.py
 │   ├── server.js
 │   └── skill_extractor.py
@@ -180,8 +168,6 @@ Make sure Python 3 is installed.
 
 ## ✅ Sample Output
 
-- `Details_csv.csv`: Tabular data of top 10 internships
-- `internship_links.txt`: Direct links to apply
 - ATS and suggestions displayed on dashboard
 
 ---

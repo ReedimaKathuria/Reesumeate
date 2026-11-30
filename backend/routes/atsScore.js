@@ -18,11 +18,11 @@ const __dirname = path.dirname(__filename);
 // ✅ Add this exact line
 GlobalWorkerOptions.standardFontDataUrl = path.resolve(
     __dirname,
-    '../../node_modules/pdfjs-dist/standard_fonts/'
+    '../node_modules/pdfjs-dist/standard_fonts/'
 );
 
 
-const upload = multer({ dest: 'backend/uploads/' });
+const upload = multer({ dest: path.resolve(__dirname, '../uploads') });
 
 // ✅ Text extraction function
 async function extractTextFromPDF(pdfPath) {
@@ -43,7 +43,7 @@ async function extractTextFromPDF(pdfPath) {
 // ✅ Gemini ATS evaluation function
 async function getATSScore(resumeText) {
     const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY);
-    const model = genAI.getGenerativeModel({ model: 'models/gemini-1.5-flash' });
+    const model = genAI.getGenerativeModel({ model: process.env.GEMINI_MODEL || 'gemini-2.5-flash' });
 
     const prompt = `
 You are an ATS bot. Given a resume, provide:
