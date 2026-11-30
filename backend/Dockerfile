@@ -1,5 +1,5 @@
 # Use Node.js + Python base image
-FROM node:18-bullseye
+FROM node:22-bookworm
 
 # Install Python3, pip, and Puppeteer dependencies
 RUN apt-get update && \
@@ -23,7 +23,7 @@ RUN npm install
 COPY . .
 
 # Install Python dependencies
-RUN pip3 install --no-cache-dir -r requirements.txt
+RUN pip3 install --no-cache-dir --break-system-packages -r requirements.txt
 
 # Expose backend port
 EXPOSE 8080
